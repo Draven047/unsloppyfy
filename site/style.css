@@ -150,3 +150,14 @@ h1 .slop{margin-left:.62em}
 }
 @media(max-width:900px){.cover{overflow:clip}.poster.end{overflow:visible}.poster{min-width:0}}
 @media(min-width:901px){.poster{width:min(100%,1180px,103svh)}}
+
+/* theme switch: the hands. --s scales both from the same painting; fingertips meet mid-screen */
+.touch{--s:min(.115vw,1.35px);position:fixed;inset:0;z-index:60;pointer-events:none;overflow:hidden;view-transition-name:touch}
+.touch img{position:absolute;max-width:none;filter:drop-shadow(0 12px 20px #0007)}
+.touch .hl{width:calc(402 * var(--s));left:calc(50% - 403 * var(--s));top:calc(50% - 85 * var(--s));mask-image:linear-gradient(90deg,#0000,#000 45%)}
+.touch .hr{width:calc(292 * var(--s));left:calc(50% + 3px);top:calc(50% - 108 * var(--s));mask-image:linear-gradient(270deg,#0000,#000 45%)}
+.touch i{position:absolute;left:calc(50% - 30px);top:calc(50% - 30px);width:60px;height:60px;border-radius:50%;background:radial-gradient(#fff,#f4e7cb99 30%,#0000 70%);scale:0}
+::view-transition-group(touch){z-index:5;animation:none}
+::view-transition-old(touch){display:none}
+::view-transition-new(touch){animation:none}
+@media(max-width:900px){.touch{--s:.24vw}}

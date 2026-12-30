@@ -8,9 +8,31 @@ label();
 th.addEventListener("click", () => {
   const flip = () => { root.dataset.theme = root.dataset.theme === "light" ? "dark" : "light"; try { localStorage.setItem("unsloppyfy-spread", root.dataset.theme); } catch { } label(); };
   if (!anim || !document.startViewTransition) return flip();
-  const r = th.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
-  document.startViewTransition(flip).ready.then(() => root.animate({ clipPath: [`circle(0 at ${x}px ${y}px)`, `circle(${Math.hypot(innerWidth, innerHeight)}px at ${x}px ${y}px)`] }, { duration: 800, easing: "cubic-bezier(.7,0,.2,1)", pseudoElement: "::view-transition-new(root)" }));
+  if (!busy) reach(flip);
 });
+
+/* the two hands from the painting meet, and the new colour spreads from their touch */
+let busy = false;
+for (const s of ["l", "r"]) new Image().src = `assets/hand-${s}.webp`;
+async function reach(flip) {
+  busy = true;
+  const box = document.createElement("div");
+  box.className = "touch"; box.setAttribute("aria-hidden", "true");
+  box.innerHTML = '<img class="hl" src="assets/hand-l.webp" alt=""><img class="hr" src="assets/hand-r.webp" alt=""><i></i>';
+  document.body.append(box);
+  const [l, r, spark] = box.children, far = innerWidth * .6, ease = "cubic-bezier(.7,0,.2,1)";
+  try {
+    await Promise.all([l, r].map(e => e.decode().catch(() => { })));
+    const come = (el, x) => el.animate([{ translate: `${x}px ${Math.abs(x) * .12}px`, opacity: 0 }, { translate: "0 0", opacity: 1 }], { duration: 620, easing: "cubic-bezier(.3,.7,.1,1)", fill: "both" }).finished;
+    await Promise.all([come(l, -far), come(r, far)]);
+    spark.animate([{ scale: 0, opacity: 1 }, { scale: 9, opacity: 0 }], { duration: 700, easing: "ease-out", fill: "both" });
+    const change = document.startViewTransition(flip);
+    await change.ready;
+    root.animate({ clipPath: [`circle(0 at 50% 50%)`, `circle(${Math.hypot(innerWidth, innerHeight) / 2 + 40}px at 50% 50%)`] }, { duration: 950, easing: ease, pseudoElement: "::view-transition-new(root)" });
+    const go = (el, x) => el.animate([{ translate: "0 0", opacity: 1 }, { translate: `${x}px ${Math.abs(x) * .12}px`, opacity: 0 }], { duration: 800, delay: 180, easing: ease, fill: "forwards" }).finished;
+    await Promise.all([go(l, -far), go(r, far), change.finished]);
+  } finally { box.remove(); busy = false; }
+}
 
 $$(".copy").forEach(b => b.addEventListener("click", async () => { const i = $("i", b); try { await navigator.clipboard.writeText($("span", b).textContent); i.textContent = "Copied"; } catch { i.textContent = "Select it to copy"; } setTimeout(() => i.textContent = "Copy", 1800); }));
 

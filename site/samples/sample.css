@@ -19,3 +19,6 @@ main[data-v=old] .new,main[data-v=new] .old{display:none}
 iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0}
 .hint{font-size:12px;color:var(--mute);padding:8px 0;text-align:center}
 @media(max-width:800px){.info{grid-template-columns:1fr;gap:4px}.info p:not(.score){display:none}.views [data-v=both]{display:none}}
+main[data-d=mobile] .screen{background:none}
+main[data-d=mobile] iframe{background:#fff;border-radius:34px;box-shadow:0 0 0 10px #111,0 0 0 11px var(--line)}
+@media(max-width:800px){.views.device{display:none}}
