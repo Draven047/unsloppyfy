@@ -161,3 +161,10 @@ h1 .slop{margin-left:.62em}
 ::view-transition-old(touch){display:none}
 ::view-transition-new(touch){animation:none}
 @media(max-width:900px){.touch{--s:.24vw}}
+
+/* how to start sits right under the hero: compact, so the commands are on screen at once */
+#start{padding-top:80px}
+#start .folio{margin-bottom:28px}
+#start h2{font-size:clamp(40px,4.6vw,74px);max-width:none}
+#start .steps{margin-top:34px}
+#start .steps>li>b{font-size:clamp(70px,6vw,96px)}
