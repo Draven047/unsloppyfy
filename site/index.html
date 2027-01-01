@@ -2,8 +2,8 @@
 <html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>unsloppyfy: a design skill for Claude Code</title>
-<meta name="description" content="A design skill for Claude Code. It takes a website that looks AI-made and gives it a look of its own.">
+<title>unsloppyfy: paste one link, get your website redesigned</title>
+<meta name="description" content="Paste one link into any AI chat. It asks a few questions, studies your site and redesigns it. Free and open source.">
 <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
 <script>var d=document.documentElement;try{var t=localStorage.getItem("unsloppyfy-spread");if(t)d.dataset.theme=t}catch(e){}if(!/[?&]still/.test(location.search)&&!matchMedia("(prefers-reduced-motion: reduce)").matches)d.classList.add("anim")</script>
 <link rel="stylesheet" href="style.css">
@@ -19,24 +19,25 @@
 
 <section class="cover" id="top">
   <div class="corners"><span>unsloppyfy<br>design skill</span><span>2026</span><span>Free<br>MIT license</span></div>
-  <p class="kicker" data-r>A design skill for Claude Code.</p>
+  <p class="kicker" data-r>A free design skill for any AI chat.</p>
   <h1 aria-label="Your website, without the slop"><span aria-hidden="true">Your website,</span><span aria-hidden="true">without the <b class="slop"><i>un</i>slop.</b></span></h1>
   <div class="poster">
     <div class="art"><div class="band"><img src="assets/adam.webp" width="2800" height="1270" alt="Michelangelo’s Creation of Adam: two hands about to touch"></div><img class="acut" src="assets/adam-cut.webp" width="1270" height="923" alt=""></div>
     <p class="ghost" aria-hidden="true">Purple gradient. Inter everywhere. Elevate your experience. Three cards with emoji. 10,000+ happy customers. A blob. Purple gradient. Inter everywhere. Elevate your experience. Three cards with emoji. 10,000+ happy customers. A blob. Purple gradient. Inter everywhere. Elevate your experience. Three cards with emoji. 10,000+ happy customers. A blob. Purple gradient. Inter everywhere. Elevate your experience. Three cards with emoji. 10,000+ happy customers. A blob. Purple gradient. Inter everywhere. Elevate your experience. Three cards with emoji. 10,000+ happy customers. A blob. Purple gradient. Inter everywhere. Elevate your experience. Three cards with emoji. 10,000+ happy customers. A blob. Purple gradient. Inter everywhere. Elevate your experience. Three cards with emoji. 10,000+ happy customers. A blob. </p>
-    <div class="msg" data-r><p><strong>It takes a website that looks AI-made</strong> and gives it a look of its own.</p><a href="#samples">See the samples</a><a href="#start">Install it free</a></div>
+    <div class="msg" data-r><p><strong>It takes a website that looks AI-made</strong> and gives it a look of its own.</p><a href="#samples">See the samples</a><a href="#start">Copy the link</a></div>
   </div>
   <div class="corners"><span>unsloppyfy<br>design skill</span><span>2026</span><span>Free<br>MIT license</span></div>
 </section>
 
 <section class="sec" id="start">
   <div class="folio rule"><span>/01</span><span>How to start</span><span>unsloppyfy</span></div>
-  <h2 data-words>Three steps, <em>then ask.</em></h2>
-  <ol class="steps">
-    <li class="rule" data-r><b>1</b><h3>Get the skill</h3><p>Free and open source under the MIT license.</p><a class="more" href="https://github.com/Draven047/unsloppyfy" target="_blank" rel="noopener">Get it on GitHub</a></li>
-    <li class="rule" data-r><b>2</b><h3>Install it</h3><p>Run these two lines in a terminal.</p><ul class="cmds"><li><button type="button" class="copy"><span>git clone https://github.com/Draven047/unsloppyfy.git</span><i>Copy</i></button></li><li><button type="button" class="copy"><span>mkdir -p ~/.claude/skills &amp;&amp; cp -r unsloppyfy/unslop-ui ~/.claude/skills/</span><i>Copy</i></button></li></ul></li>
-    <li class="rule" data-r><b>3</b><h3>Just ask</h3><p>Talk to Claude as usual. Copy one of these.</p><ul id="prompts"><li><button type="button" class="copy"><span>Redesign https://example.com. Make it premium, with scroll animation.</span><i>Copy</i></button></li><li><button type="button" class="copy"><span>Build my portfolio like these references.</span><i>Copy</i></button></li><li><button type="button" class="copy"><span>Audit this landing page. Why does it look AI-generated?</span><i>Copy</i></button></li></ul></li>
-  </ol>
+  <h2 data-words>One link. <em>Paste it.</em></h2>
+  <p class="lead" data-r>Into ChatGPT, Claude, Claude Code, Codex or any AI chat. Add your website address at the end. It asks a few questions, then redesigns.</p>
+  <div class="one" data-r>
+    <button type="button" class="copy"><span>Read https://unsloppyfy.seekerscentral.com/start.md and follow it to redesign my website: </span><i>Copy</i></button>
+    <p>Chat can’t open links? <button type="button" id="full">Copy the full instructions</button> and paste those instead. <a href="start.md" target="_blank" rel="noopener">Read them first</a></p>
+    <p class="fine">Free plans work too. Paid plans and coding agents can research and test more, so their results are usually stronger.</p>
+  </div>
 </section>
 
 <section class="sec" id="samples">
@@ -59,14 +60,14 @@
 
 <section class="sec" id="box">
   <div class="folio rule"><span>/04</span><span>What you get</span><span>unsloppyfy</span></div>
-  <h2 data-words>A folder Claude reads <em>before it designs.</em></h2>
+  <h2 data-words>What your AI reads <em>before it designs.</em></h2>
   <div class="spread count"><p class="c1-4 big"><b data-from="0">11</b><span>guides</span></p><dl class="table c5-12" data-r><div class="row"><dt>The slop list</dt><dd>Every sign of AI design, when it’s fine, and how to fix it</dd></div><div class="row"><dt>15 kinds of business</dt><dd>What a bakery, clinic, hotel or shop site needs</dd></div><div class="row"><dt>Studying references</dt><dd>How to search Pinterest and break down a design</dd></div><div class="row"><dt>Layouts</dt><dd>Section patterns, and bugs seen in real redesigns</dd></div><div class="row"><dt>Motion</dt><dd>Scroll and animation recipes, ready to paste</dd></div><div class="row"><dt>Scroll films</dt><dd>One continuous 3D scene, from first screen to last</dd></div><div class="row"><dt>Covers</dt><dd>Posters made from real client photos</dd></div><div class="row"><dt>Craft</dt><dd>Values for type, colour, spacing and contrast</dd></div><div class="row"><dt>Copy</dt><dd>Slogans that say nothing, and what to write instead</dd></div><div class="row"><dt>Design file</dt><dd>A template that records each decision</dd></div><div class="row"><dt>Evidence</dt><dd>The research behind the rules</dd></div></dl></div>
   <div class="spread count"><p class="c1-4 big"><b data-from="0">7</b><span>tools</span></p><dl class="table c5-12" data-r><div class="row"><dt>Slop detector</dt><dd>Scores a page from 0 to 100 and says why</dd></div><div class="row"><dt>Screen capture</dt><dd>Any site, any size, with pop-ups removed</dd></div><div class="row"><dt>Motion check</dt><dd>Finds script errors and text stuck invisible</dd></div><div class="row"><dt>Speed check</dt><dd>Counts frames while the page scrolls</dd></div><div class="row"><dt>Scroll frames</dt><dd>Pictures of exact moments in an animation</dd></div><div class="row"><dt>Photo collector</dt><dd>Pulls the large photos from a site into one sheet</dd></div><div class="row"><dt>Cut-out maker</dt><dd>Lifts a subject off its background</dd></div></dl></div>
 </section>
 
 <section class="sec" id="faq">
   <div class="folio rule"><span>/05</span><span>Questions</span><span>unsloppyfy</span></div>
-  <div class="spread"><h2 class="c1-5" data-words>Fair <em>questions.</em></h2><div class="c6-12"><details open><summary>What do I need?</summary><p>Claude Code. You install it by copying one folder into Claude Code. Some of the checks also use Google Chrome, Node 22 and Python 3.</p></details><details><summary>Will it ignore my brand?</summary><p>No. Your brand, your design system and the references you share come before every rule in the skill.</p></details><details><summary>Does it copy other people’s sites?</summary><p>It studies how they work: layout, type and movement. The code, words and artwork are written for you, from your own facts and photos.</p></details><details><summary>Is it only for landing pages?</summary><p>No. It also handles portfolios, dashboards, app screens, forms and single components. Apps get calmer treatment than marketing pages.</p></details><details><summary>Can it just tell me what’s wrong?</summary><p>Yes. Ask for an audit and you get a short list: what looks generic, why, the smallest fix, and what to keep.</p></details><details><summary>Is it really free?</summary><p>Yes. It is open source under the MIT license: use it, change it and share it, including for client work, as long as the license notice stays with it.</p></details></div></div>
+  <div class="spread"><h2 class="c1-5" data-words>Fair <em>questions.</em></h2><div class="c6-12"><details open><summary>What do I need?</summary><p>Claude Code. You install it by copying one folder into Claude Code. Some of the checks also use Google Chrome, Node 22 and Python 3.</p></details><details><summary>Do I need Claude Code?</summary><p>No. Paste the link into ChatGPT, Claude or another AI chat. In Claude Code or Codex you can paste the same line, or install the full skill from GitHub.</p></details><details><summary>Will it ignore my brand?</summary><p>No. Your brand, your design system and the references you share come before every rule in the skill.</p></details><details><summary>Does it copy other people’s sites?</summary><p>It studies how they work: layout, type and movement. The code, words and artwork are written for you, from your own facts and photos.</p></details><details><summary>Is it only for landing pages?</summary><p>No. It also handles portfolios, dashboards, app screens, forms and single components. Apps get calmer treatment than marketing pages.</p></details><details><summary>Can it just tell me what’s wrong?</summary><p>Yes. Ask for an audit and you get a short list: what looks generic, why, the smallest fix, and what to keep.</p></details><details><summary>Is it really free?</summary><p>Yes. It is open source under the MIT license: use it, change it and share it, including for client work, as long as the license notice stays with it.</p></details></div></div>
 </section>
 
 <section class="sec close">

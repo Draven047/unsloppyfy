@@ -14,6 +14,12 @@ Work to the standard of the best studio in the field. In practice that means the
 
 The test for every element is still **"Why is this here?"** — but the answer can be *"because this business's genre does it well"*. A booking bar docked in a travel hero, a giant gradient word behind a temple, an all-caps poster strip on a heritage page: chosen for the genre, those are decisions. The same things pasted on every site are slop. **Slop is a missing decision, not a style.**
 
+## Start by asking
+
+Before building anything, ask one numbered batch of questions with suggested answers: the website address, what they do and who for, what a visitor should do, likes, dislikes and references, the format wanted (single HTML file, project files, React, Next.js, WordPress), and what tools and plan they are on. Skip what is already answered, ask follow-ups until the business is clear, then name the kind of site (portfolio, travel, clinic, appointments, shop, food, software, local service, other), confirm it and ask what that kind needs. If the user says to decide, decide and say what you chose.
+
+For a scroll-driven hero, start from `assets/motion-kit.html`: one set of cards that moves through an arc, two stacks, a drum and a tunnel, with reveals and photo wipes, no libraries. Restyle it for the business; never ship it unchanged.
+
 ## Pick the mode
 
 | The user wants… | Mode |

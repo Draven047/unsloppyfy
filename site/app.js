@@ -82,3 +82,8 @@ if (anim) {
   };
   requestAnimationFrame(frame);
 }
+
+/* the whole instruction file, for chats that cannot open a link */
+{ const b = $("#full"); if (b) { let text = ""; const load = () => fetch("start.md").then(r => r.ok ? r.text() : Promise.reject()).then(t => text = t);
+  load().catch(() => { });
+  b.addEventListener("click", async () => { try { await navigator.clipboard.writeText(text || await load()); b.textContent = "Copied. Paste it in your chat"; } catch { open("start.md", "_blank"); } setTimeout(() => b.textContent = "Copy the full instructions", 2600); }); } }

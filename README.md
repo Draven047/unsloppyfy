@@ -1,8 +1,16 @@
 # Unslop UI
 
-A free design skill for Claude Code. It takes a website that looks AI-made and gives it a look of its own.
+A free design skill for any AI chat. It takes a website that looks AI-made and gives it a look of its own.
 
 **Website:** https://unsloppyfy.seekerscentral.com · **Download:** [latest release](https://github.com/Draven047/unsloppyfy/releases/latest)
+
+## Fastest: paste one line in any AI chat
+
+```
+Read https://unsloppyfy.seekerscentral.com/start.md and follow it to redesign my website: 
+```
+
+Works in ChatGPT, Claude, Claude Code and Codex. It asks a few questions first. If your chat cannot open links, paste the contents of [start.md](site/start.md) instead. Results depend on the model and plan.
 
 ## Install in Claude Code
 

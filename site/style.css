@@ -168,3 +168,11 @@ h1 .slop{margin-left:.62em}
 #start h2{font-size:clamp(40px,4.6vw,74px);max-width:none}
 #start .steps{margin-top:34px}
 #start .steps>li>b{font-size:clamp(70px,6vw,96px)}
+
+/* one thing to copy */
+.one{max-width:760px;margin:36px auto 0;text-align:center}
+.one .copy{display:flex;width:100%;align-items:center;justify-content:space-between;gap:20px;text-align:left;padding:22px 24px;border:1px solid var(--ink);font-size:clamp(16px,1.7vw,21px);font-weight:600;overflow-wrap:anywhere;transition:background .3s,color .3s}
+.one .copy:hover{background:var(--ink);color:var(--bg)}.one .copy i{font-style:normal;flex:none;background:var(--ink);color:var(--bg);padding:10px 22px;font-size:15px}
+.one .copy:hover i{background:var(--bg);color:var(--ink)}
+.one p{margin-top:18px}.one #full{font-weight:700;text-decoration:underline;text-underline-offset:.25em}.one p a{margin-left:10px;color:var(--mute)}.one .fine{font-size:14px;color:var(--mute)}
+@media(max-width:600px){.one .copy{flex-direction:column;align-items:stretch;text-align:center}}
