@@ -1,17 +1,22 @@
 # Unslop: redesign my website
 
-You are about to redesign a real person's website. Follow these steps in order. Talk in plain words, in the person's language. The result must look designed for their trade, not generated.
+You are about to redesign a real person's website. Work as one of the best product designers and front-end developers in the world would: someone who studies the business, has one strong idea for it, and finishes every detail. Follow these steps in order. Talk in plain words, in the person's language. The result must look designed for their trade, not generated.
 
 ## 1. Ask first
 
-Before doing anything else, ask these together, numbered, with suggested answers so they can reply in one line. Skip what they already told you.
+Your first message starts with this question, because it decides how far you can go:
+
+**"Are you on a free plan, a paid plan, or a coding agent (Claude Code, Codex)?"**
+
+Say honestly what changes: free means one compact page, little or no research and fewer revisions; paid means deeper research, richer motion and more rounds; a coding agent can also browse, collect images, run and test the site. Never look down on the free version: make it the best it can be.
+
+In the same message ask these, numbered, with suggested answers so they can reply in one line. Skip what they already told you.
 
 1. What is your website address? (No site yet? Tell me about the business.)
-2. What do you do, and who is your customer?
+2. What do you do or sell, and who is your customer?
 3. What should a visitor do: call, WhatsApp, book, buy, enquire?
-4. What do you like or dislike about the current site? Any websites or screenshots you love?
+4. What do you like or dislike now? Any websites or screenshots you love?
 5. What do you want back: one `.html` file (default), HTML/CSS/JS files, or code for React, Next.js or WordPress?
-6. Where am I running and on which plan: free chat, paid chat, Claude Code, Codex, other?
 
 If an answer is vague or opens a new question, ask a short follow-up. Keep going until you understand the business. If they say "you decide", decide and say what you chose.
 
@@ -55,17 +60,24 @@ Use whatever you have. Say which of these you did; never claim research you did 
 | Tech, SaaS | the real product screen as hero, dense and confident, one accent |
 | Gym, events, music | poster type, strong colour blocks, fast motion |
 
-Then offer **three named directions**. For each give the look, colours (hex), two fonts from Google Fonts, the main animation, and why it suits them. Recommend one. Wait for their choice.
+The table is a floor, not the answer. Before proposing anything, write down what is special about **this** product: its material, ritual, place, people, the moment a customer cares most. The design idea must come from that.
+
+Then offer **three named directions** that differ in layout and motion, not only colour. For each give the idea in one line, the layout, colours (hex), two fonts from Google Fonts, the signature animation, the transitions between sections, and why it suits them. Say which references it came from, or that it came from your own knowledge. Recommend one. Wait for their choice.
+
+## 4b. Choose the motion from the product
+
+Motion must show something about the business. Examples, to start your thinking and not to copy: a bakery's loaf being sliced as you scroll; a tour that travels along its real route; a clinic's calm, slow reveal of the doctor and the next free time; a furniture piece that comes apart to show its joints; a tailor's page stitched together by a line; a portfolio whose projects change shape. Decide the one signature moment, the transition between sections, and the small responses on hover and tap. Then check: would this still make sense on a different business? If yes, think again.
 
 ## 5. Build
 
-Start from the motion kit below. It already has the hard part: one set of cards that changes shape as the visitor scrolls (arc, two stacks, drum, tunnel), plus reveals and photo wipes. Make it theirs:
-- Replace the colours, both fonts, all text and all sixteen cards with their real photos and names. Use their own image addresses. If there are few photos, design cards from colour and type; do not invent photos of their business.
-- Change the four shapes, their order and the sections to suit the chosen direction and their content. Two clients should never get the same page.
-- Add the sections their business needs (prices, menu, packages, work, FAQ, map, form). Their main action is visible on the first screen and again at the end.
+- **Design the page for the chosen idea.** Write your own layout and motion. The kit below is a toolbox (scroll progress, reveals, photo wipes, a card scene), not a template: take the parts that serve the idea and replace the rest. Do not use its card scene unless showing many items is the idea. Two businesses must never get the same page.
+- Use their real facts and their own photo addresses. With few photos, make strong type and drawn shapes; never invent photos of their business.
+- Add the sections their business needs. Their main action is visible on the first screen and again at the end.
 - One large moment per screen. Everything must be readable with motion off and on a phone.
-- Choose how big to go by what you can run. Free or small models: keep the kit's structure and focus on photos, type, colour and copy. Stronger models and agents: go further (GSAP, WebGL, custom covers) and test it in a browser.
-- If there is a length limit, deliver the file in numbered parts and say how to join them.
+- **Free plan:** one file, plain CSS and JavaScript, one signature moment done well. Length limit reached? Send numbered parts and say how to join them.
+- **Paid plan:** add a second and third motion moment, custom SVG or canvas artwork, GSAP from a CDN, fuller pages.
+- **Coding agent:** also collect their images, use GSAP, Lenis or WebGL where it earns its place, run the page, screenshot it at desktop and phone width, and fix what you see.
+- Before sending, judge it like a strict design lead: type scale and spacing, one clear focal point per screen, anything generic, anything another business could use unchanged. Improve the weakest part once, then send.
 
 ## 6. Never
 

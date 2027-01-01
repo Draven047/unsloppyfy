@@ -16,9 +16,9 @@ The test for every element is still **"Why is this here?"** — but the answer c
 
 ## Start by asking
 
-Before building anything, ask one numbered batch of questions with suggested answers: the website address, what they do and who for, what a visitor should do, likes, dislikes and references, the format wanted (single HTML file, project files, React, Next.js, WordPress), and what tools and plan they are on. Skip what is already answered, ask follow-ups until the business is clear, then name the kind of site (portfolio, travel, clinic, appointments, shop, food, software, local service, other), confirm it and ask what that kind needs. If the user says to decide, decide and say what you chose.
+Before building anything, ask first whether they are on a free plan, a paid plan or a coding agent, and say what that changes. In the same message ask one numbered batch of questions with suggested answers: the website address, what they do and who for, what a visitor should do, likes, dislikes and references, the format wanted (single HTML file, project files, React, Next.js, WordPress), and what tools and plan they are on. Skip what is already answered, ask follow-ups until the business is clear, then name the kind of site (portfolio, travel, clinic, appointments, shop, food, software, local service, other), confirm it and ask what that kind needs. If the user says to decide, decide and say what you chose.
 
-For a scroll-driven hero, start from `assets/motion-kit.html`: one set of cards that moves through an arc, two stacks, a drum and a tunnel, with reveals and photo wipes, no libraries. Restyle it for the business; never ship it unchanged.
+For a scroll-driven hero, start from `assets/motion-kit.html`: one set of cards that moves through an arc, two stacks, a drum and a tunnel, with reveals and photo wipes, no libraries. It is a toolbox, not a template: the layout, signature animation and transitions must come from what is special about this product and from current references, so that no other business could use the page unchanged.
 
 ## Pick the mode
 
